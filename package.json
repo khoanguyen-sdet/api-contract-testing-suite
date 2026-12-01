@@ -1,0 +1,17 @@
+{
+  "name": "api-contract-testing-suite",
+  "version": "1.0.0",
+  "description": "TypeScript API & Contract Testing suite using Vitest and Zod schema validation with latency SLA enforcement.",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8",
+    "zod": "^3.24.1"
+  }
+}
